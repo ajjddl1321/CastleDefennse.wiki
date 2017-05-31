@@ -10,7 +10,7 @@
 
 ### 수정된 프로그램
 
-![수정된 프로그램](C:\Users\UNICOM\Desktop\오픈소스\뻐꾸기\수정내용.jpg)
+![수정된 프로그램](C:\Users\UNICOM\Desktop\오픈소스\뻐꾸기\수정내용.JPG)
 
 ### 게임 실행 방법
 
